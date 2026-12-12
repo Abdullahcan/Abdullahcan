@@ -12,8 +12,18 @@ Fikirden App Store / Google Play yayınına kadar ürün geliştiriyorum.
 - [StreetMenu](https://github.com/Abdullahcan/StreetMenu) — SwiftUI · MVVM · async/await · Swift Testing · CI
 - [StampCard](https://github.com/Abdullahcan/StampCard) — React Native (Expo) · TypeScript · Jest · CI
 
-**Teknolojiler**
-`Swift` `SwiftUI` `UIKit` `Combine` `React Native` `Firebase` `JavaScript` `React` `Node.js` `PHP` `MySQL` `MongoDB`
+### 🛠 Teknolojiler
+<p>
+  <img src="https://skillicons.dev/icons?i=swift,react,ts,js,nodejs,php,html,css,mysql,mongodb,firebase,git,github,githubactions,figma&perline=8" alt="Tech stack" />
+</p>
+
+### 📊 GitHub
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullahcan&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Abdullahcan&hide_border=true&theme=transparent" alt="GitHub streak" />
+</p>
+
+<img src="https://raw.githubusercontent.com/Abdullahcan/Abdullahcan/output/github-snake.svg" alt="Contribution snake" />
 
 ---
 
