@@ -19,11 +19,13 @@ Fikirden App Store / Google Play yayınına kadar ürün geliştiriyorum.
 
 ### 📊 GitHub
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullahcan&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=Abdullahcan&hide_border=true&theme=transparent" alt="GitHub streak" />
 </p>
 
-<img src="https://raw.githubusercontent.com/Abdullahcan/Abdullahcan/output/github-snake.svg" alt="Contribution snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdullahcan/Abdullahcan/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Abdullahcan/Abdullahcan/output/github-snake.svg" alt="Contribution snake" />
+</picture>
 
 ---
 
