@@ -8,6 +8,10 @@ Fikirden App Store / Google Play yayınına kadar ürün geliştiriyorum.
 - 📍 Ordu, Türkiye · Remote veya taşınmaya açık
 - 🔗 [canelibol.com.tr](https://canelibol.com.tr) · [LinkedIn](https://www.linkedin.com/in/can-elibol-aa836b18b)
 
+**Açık kaynak örnek projeler**
+- [StreetMenu](https://github.com/Abdullahcan/StreetMenu) — SwiftUI · MVVM · async/await · Swift Testing · CI
+- [StampCard](https://github.com/Abdullahcan/StampCard) — React Native (Expo) · TypeScript · Jest · CI
+
 **Teknolojiler**
 `Swift` `SwiftUI` `UIKit` `Combine` `React Native` `Firebase` `JavaScript` `React` `Node.js` `PHP` `MySQL` `MongoDB`
 
